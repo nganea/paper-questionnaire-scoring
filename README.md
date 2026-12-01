@@ -105,7 +105,7 @@ The item CSV records selected option as `Raw` (1 or 2) and its weighted `Score`.
 
 ## STAI Form Y
 
-The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and general anxiety proneness (Y-2). Score each response from 1 to 4 and reverse anxiety-absent items as `5 − response`. Sum each form separately for two scores of **20–80**. Higher scores indicate greater anxiety. [Spielberger et al., 1983, instrument overview](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html)
+The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and general anxiety proneness (Y-2). Record each response as selected (1–4). For designated items that describe feeling calm, relaxed or otherwise free of anxiety, reverse the score before adding it to the total (1 becomes 4, 2 becomes 3, 3 becomes 2, and 4 becomes 1). Sum each form separately for two scores of **20–80**. Higher scores indicate greater anxiety. [Spielberger et al., 1983, instrument overview](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html)
 
 Adult screening studies commonly use cut-off scores of **40 for State Anxiety** and **44 for Trait Anxiety**. Scores at or above the relevant cut-off are flagged as elevated in those studies. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
 
