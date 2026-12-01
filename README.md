@@ -2,6 +2,8 @@
 
 Python scripts for extracting item responses and calculating scores from scanned paper questionnaires. Each script processes one questionnaire type. Review the extracted responses against the original scans before using the scores.
 
+Try the [synthetic example](examples/) to run the CD-RISC-10 parser on a demo PDF and compare your item CSV, summary CSV and debug image with the expected outputs. The actual questionnaire forms and scans that reproduce them are omitted from this public repository because of copyright and permission restrictions.
+
 ## Quick start
 
 1. Install the software below. Download or clone this repository.

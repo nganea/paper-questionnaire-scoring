@@ -8,3 +8,9 @@ __pycache__/
 *.jpg
 *.jpeg
 *.docx
+
+# Public synthetic demonstration only
+!/examples/Demo_CD_RISC.pdf
+!/examples/Demo_CD_RISC_debug.png
+!/examples/Demo_CD_RISC_parsed_answers.csv
+!/examples/Demo_CD_RISC_parsed_answers_perQ.csv
