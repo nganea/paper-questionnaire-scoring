@@ -112,7 +112,9 @@ The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and gener
 | State Anxiety (Y-1, items 1–20) | 1, 2, 5, 8, 10, 11, 15, 16, 19, 20 |
 | Trait Anxiety (Y-2, items 21–40) | 21, 23, 26, 27, 30, 33, 34, 36, 39 |
 
-Use the selected value directly for all other items. The Methods section of [Yang et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383064/) lists the reverse-scored items for both forms. For additional studies on the psychometric properties of Form Y, see [Seok et al., 2018](https://www.mdpi.com/2071-1050/10/9/3311) and [Ilardi et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7968568/).
+Sources for the reverse-scoring table are [Seok et al., 2018](https://www.mdpi.com/2071-1050/10/9/3311) and [Yang et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383064/).
+
+For all other items, use the selected value directly.
 
 Adult screening studies commonly use cut-off scores of **40 for State Anxiety** and **44 for Trait Anxiety**. Scores at or above the relevant cut-off are flagged as elevated in those studies. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
 
