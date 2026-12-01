@@ -1,0 +1,5 @@
+numpy
+pandas
+opencv-python-headless
+pdf2image
+pytesseract

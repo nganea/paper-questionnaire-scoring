@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.pyc
+*.pdf
+*.csv
+*.png
+*.webp
+*.jpg
+*.jpeg
+*.docx
