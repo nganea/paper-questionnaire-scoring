@@ -83,13 +83,13 @@ OCR groups labels by line and numbers the lines in order. If a whole line goes u
 
 ## CD-RISC-10
 
-The **10-item Connor–Davidson Resilience Scale** measures self-reported resilience. Sum the ten 0–4 responses for **0–40**, with higher scores indicating greater resilience. The manual gives US adult general-population reference quartiles of **0–29, 30–32, 33–36 and 37–40**. These are descriptive norms. For adolescent samples, use suitable age- and population-specific data where available. [Campbell-Sills & Stein, 2007](https://pubmed.ncbi.nlm.nih.gov/18157881/) · CD-RISC manual
+The **10-item Connor–Davidson Resilience Scale** measures self-reported resilience. Sum the ten 0–4 responses for **0–40**, with higher scores indicating greater resilience. The manual gives US adult general-population reference quartiles of **0–29, 30–32, 33–36 and 37–40**. These are descriptive norms. For adolescent samples, use suitable age- and population-specific data where available. [Campbell-Sills & Stein, 2007](https://pubmed.ncbi.nlm.nih.gov/18157881/)
 
 The item CSV reports question, value and label. If no option exceeds the darkness threshold, the row is omitted, and the script still sums the detected values. Check the grid and all ten items before accepting the total.
 
 ## PedsQL
 
-**PedsQL 4.0 Generic Core Scales** measure health-related quality of life across physical (8 items), emotional (5), social (5) and school (5) functioning. The **Multidimensional Fatigue Scale** measures general, sleep/rest and cognitive fatigue (6 items each). Both reverse-transform raw scores `0, 1, 2, 3, 4` to `100, 75, 50, 25, 0`. Higher Generic Core scores mean better quality of life. Higher Fatigue scores mean fewer fatigue problems. [Official scoring instructions](https://www.pedsql.org/score.html) · Varni et al., 2002, paediatric cancer and fatigue
+**PedsQL 4.0 Generic Core Scales** measure health-related quality of life across physical (8 items), emotional (5), social (5) and school (5) functioning. The **Multidimensional Fatigue Scale** measures general, sleep/rest and cognitive fatigue (6 items each). Both reverse-transform raw scores `0, 1, 2, 3, 4` to `100, 75, 50, 25, 0`. Higher Generic Core scores mean better quality of life. Higher Fatigue scores mean fewer fatigue problems. [Official scoring instructions](https://www.pedsql.org/score.html) · [Varni et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11468499/)
 
 Average the transformed responses within each scale. For the Generic Core and Fatigue totals, average the respective 23 or 18 items on a complete form. With missing answers, average answered items for eligible scores and withhold a score where more than half its items are missing. The optional Psychosocial Health Summary combines the 15 emotional, social and school items and can be calculated from the reviewed item file. [PedsQL scoring manual](https://pedsql.org/PedsQL-Scoring.pdf)
 
@@ -105,8 +105,8 @@ The item CSV records selected option as `Raw` (1 or 2) and its weighted `Score`.
 
 ## STAI Form Y
 
-The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and general anxiety proneness (Y-2). Score each response from 1 to 4 and reverse anxiety-absent items as `5 − response`. Sum each form separately for two scores of **20–80**. Higher scores indicate greater anxiety. [Spielberger et al., 1983, instrument overview](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html) · [Publisher manual](https://www.mindgarden.com/145-state-trait-anxiety-inventory-for-adults)
+The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and general anxiety proneness (Y-2). Score each response from 1 to 4 and reverse anxiety-absent items as `5 − response`. Sum each form separately for two scores of **20–80**. Higher scores indicate greater anxiety. [Spielberger et al., 1983, instrument overview](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html)
 
-Adult screening studies commonly use **40 or higher for State** and **44 or higher for Trait**. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
+Adult screening studies commonly use cut-off scores of **40 for State Anxiety** and **44 for Trait Anxiety**. Scores at or above the relevant cut-off are flagged as elevated in those studies. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
 
-Check both pages against the item CSV (`raw` and `scored`). The parser picks a cell even for a blank item. This version includes items **23 and 34** in the Form Y Trait reverse key. If you used the earlier script, recompute Trait totals from reviewed raw responses. [Form Y reverse-scoring reference](https://doi.org/10.3389/fneur.2019.00049)
+Check both pages against the item CSV (`raw` and `scored`). The parser picks a cell even for a blank item. This version includes items **23 and 34** in the Form Y Trait reverse key. If you used the earlier script, recompute Trait totals from reviewed raw responses.
