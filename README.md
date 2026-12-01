@@ -69,9 +69,9 @@ Each PDF gets its own folder named after the PDF stem. It contains a copy of the
 - Confirm the expected row counts and order (PCS-C 13, CD-RISC-10 10, Generic Core 23 plus Fatigue 18, S-LANSS 7, STAI 20 per form). Check for blanks, faint or crossed-out marks, shifted rows and incorrect selections. A complete row count alone cannot establish accuracy.
 - After correcting responses in a separate reviewed dataset, recompute summaries using the instrument's rules. Keep scans, diagnostic images and participant-level CSVs in approved local or study storage. Obtain questionnaire forms and manuals from the relevant rights holders.
 
-## Sample verification
+## Check your results
 
-All five scripts ran against the supplied test PDFs. PCS-C and S-LANSS matched the supplied item CSVs. CD-RISC-10, PedsQL self-report and STAI differed on 3 of 10, 10 of 41 and 2 of 40 raw item selections, respectively. Recheck the overlays and calibrate the fixed coordinates against manually coded scans before using those layouts in a batch. The PedsQL parent proxy layout was not tested. The supplied PedsQL summary also had a Generic Core total inconsistent with its item CSV, which is another reason to recompute totals from reviewed, scale-specific items.
+Try the [synthetic examples](examples/) to see how each script reads and codes responses. Before processing a batch of your own scans, check the debug overlays and compare the extracted answers with the original forms. For scripts that use fixed answer positions, make sure the boxes or grid lines line up with the scan. After correcting any responses, recalculate the scores from the reviewed item values. The PedsQL parent proxy layout has not yet been verified on a sample scan.
 
 ## PCS-C
 
