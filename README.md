@@ -83,13 +83,13 @@ OCR groups labels by line and numbers the lines in order. If a whole line goes u
 
 ## CD-RISC-10
 
-The **10-item Connor–Davidson Resilience Scale** measures self-reported resilience. Sum the ten 0–4 responses for **0–40**, with higher scores indicating greater resilience. The manual gives US adult general-population reference quartiles of **0–29, 30–32, 33–36 and 37–40**. These are descriptive norms. For adolescent samples, use suitable age- and population-specific data where available. [Campbell-Sills & Stein, 2007](https://pubmed.ncbi.nlm.nih.gov/18157881/) · [CD-RISC manual](https://www.cd-risc.com/CD-RISC%20Manual%2008-19-18.pdf#page=6)
+The **10-item Connor–Davidson Resilience Scale** measures self-reported resilience. Sum the ten 0–4 responses for **0–40**, with higher scores indicating greater resilience. The manual gives US adult general-population reference quartiles of **0–29, 30–32, 33–36 and 37–40**. These are descriptive norms. For adolescent samples, use suitable age- and population-specific data where available. [Campbell-Sills & Stein, 2007](https://pubmed.ncbi.nlm.nih.gov/18157881/) · CD-RISC manual
 
 The item CSV reports question, value and label. If no option exceeds the darkness threshold, the row is omitted, and the script still sums the detected values. Check the grid and all ten items before accepting the total.
 
 ## PedsQL
 
-**PedsQL 4.0 Generic Core Scales** measure health-related quality of life across physical (8 items), emotional (5), social (5) and school (5) functioning. The **Multidimensional Fatigue Scale** measures general, sleep/rest and cognitive fatigue (6 items each). Both reverse-transform raw scores `0, 1, 2, 3, 4` to `100, 75, 50, 25, 0`. Higher Generic Core scores mean better quality of life. Higher Fatigue scores mean fewer fatigue problems. [Official scoring instructions](https://www.pedsql.org/score.html) · [Varni et al., 2002, paediatric cancer and fatigue](https://doi.org/10.1002/cncr.10428)
+**PedsQL 4.0 Generic Core Scales** measure health-related quality of life across physical (8 items), emotional (5), social (5) and school (5) functioning. The **Multidimensional Fatigue Scale** measures general, sleep/rest and cognitive fatigue (6 items each). Both reverse-transform raw scores `0, 1, 2, 3, 4` to `100, 75, 50, 25, 0`. Higher Generic Core scores mean better quality of life. Higher Fatigue scores mean fewer fatigue problems. [Official scoring instructions](https://www.pedsql.org/score.html) · Varni et al., 2002, paediatric cancer and fatigue
 
 Average the transformed responses within each scale. For the Generic Core and Fatigue totals, average the respective 23 or 18 items on a complete form. With missing answers, average answered items for eligible scores and withhold a score where more than half its items are missing. The optional Psychosocial Health Summary combines the 15 emotional, social and school items and can be calculated from the reviewed item file. [PedsQL scoring manual](https://pedsql.org/PedsQL-Scoring.pdf)
 
