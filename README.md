@@ -110,3 +110,11 @@ The **State–Trait Anxiety Inventory (STAI Form Y)** measures how anxious someo
 Adult screening studies commonly use cut-off scores of **40 for State Anxiety** and **44 for Trait Anxiety**. Scores at or above the relevant cut-off are flagged as elevated in those studies. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
 
 Check both pages against the item CSV (`raw` and `scored`). The parser picks a cell even for a blank item. This version includes items **23 and 34** in the Form Y Trait reverse key. If you used the earlier script, recompute Trait totals from reviewed raw responses.
+
+## Development
+
+I developed these scripts with assistance from OpenAI’s GPT-4o. I used GPT‑6 to help prepare this repository, document the scoring workflows and create the synthetic examples.
+
+## Licence
+
+The scripts, documentation and synthetic examples in this repository are available under the [MIT License](LICENSE). The original questionnaire forms are subject to their respective rights holders’ terms.
