@@ -1,0 +1,42 @@
+section,question,score,transformed
+Physical,1,0,100
+Physical,2,1,75
+Physical,3,2,50
+Physical,4,3,25
+Physical,5,4,0
+Physical,6,0,100
+Physical,7,1,75
+Physical,8,2,50
+Emotional,9,3,25
+Emotional,10,4,0
+Emotional,11,0,100
+Emotional,12,1,75
+Emotional,13,2,50
+Social,14,3,25
+Social,15,4,0
+Social,16,0,100
+Social,17,1,75
+Social,18,2,50
+School,19,3,25
+School,20,4,0
+School,21,0,100
+School,22,1,75
+School,23,2,50
+General Fatigue,24,3,25
+General Fatigue,25,4,0
+General Fatigue,26,0,100
+General Fatigue,27,1,75
+General Fatigue,28,2,50
+General Fatigue,29,3,25
+Sleep Fatigue,30,4,0
+Sleep Fatigue,31,0,100
+Sleep Fatigue,32,1,75
+Sleep Fatigue,33,2,50
+Sleep Fatigue,34,3,25
+Sleep Fatigue,35,4,0
+Cognitive Fatigue,36,0,100
+Cognitive Fatigue,37,1,75
+Cognitive Fatigue,38,2,50
+Cognitive Fatigue,39,3,25
+Cognitive Fatigue,40,4,0
+Cognitive Fatigue,41,0,100
