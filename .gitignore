@@ -14,3 +14,26 @@ __pycache__/
 !/examples/Demo_CD_RISC_debug.png
 !/examples/Demo_CD_RISC_parsed_answers.csv
 !/examples/Demo_CD_RISC_parsed_answers_perQ.csv
+!/examples/Demo_C_PedsQL.pdf
+!/examples/Demo_C_PedsQL_1_Physical_debug.png
+!/examples/Demo_C_PedsQL_2_Emotional_debug.png
+!/examples/Demo_C_PedsQL_3_Social_debug.png
+!/examples/Demo_C_PedsQL_4_School_debug.png
+!/examples/Demo_C_PedsQL_5_General Fatigue_debug.png
+!/examples/Demo_C_PedsQL_6_Sleep Fatigue_debug.png
+!/examples/Demo_C_PedsQL_7_Cognitive Fatigue_debug.png
+!/examples/Demo_C_PedsQL_parsed_answers.csv
+!/examples/Demo_C_PedsQL_parsed_answers_perQ.csv
+!/examples/Demo_PCS.pdf
+!/examples/Demo_PCS_debug.png
+!/examples/Demo_PCS_parsed_answers.csv
+!/examples/Demo_PCS_parsed_answers_perQ.csv
+!/examples/Demo_S-LANSS.pdf
+!/examples/Demo_S-LANSS_debug.png
+!/examples/Demo_S-LANSS_parsed_answers.csv
+!/examples/Demo_S-LANSS_parsed_answers_perQ.csv
+!/examples/Demo_STAI.pdf
+!/examples/Demo_STAI_debug_page_State.png
+!/examples/Demo_STAI_debug_page_Trait.png
+!/examples/Demo_STAI_parsed_answers_perQ.csv
+!/examples/Demo_STAI_parsed_summary.csv
