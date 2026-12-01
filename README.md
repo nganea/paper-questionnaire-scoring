@@ -105,16 +105,7 @@ The item CSV records selected option as `Raw` (1 or 2) and its weighted `Score`.
 
 ## STAI Form Y
 
-The **State–Trait Anxiety Inventory** measures current anxiety (Y-1) and general anxiety proneness (Y-2). Record each response as selected (1–4). For designated items that describe feeling calm, relaxed or otherwise free of anxiety, reverse the score before adding it to the total (1 becomes 4, 2 becomes 3, 3 becomes 2, and 4 becomes 1). Sum each form separately for two scores of **20–80**. Higher scores indicate greater anxiety. [Spielberger et al., 1983, instrument overview](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html)
-
-| Form | Items to reverse-score |
-| --- | --- |
-| State Anxiety (Y-1, items 1–20) | 1, 2, 5, 8, 10, 11, 15, 16, 19, 20 |
-| Trait Anxiety (Y-2, items 21–40) | 21, 23, 26, 27, 30, 33, 34, 36, 39 |
-
-Sources for the reverse-scoring table are [Seok et al., 2018](https://www.mdpi.com/2071-1050/10/9/3311) and [Yang et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383064/).
-
-For all other items, use the selected value directly.
+The **State–Trait Anxiety Inventory (STAI Form Y)** measures how anxious someone feels right now (State Anxiety, Y-1) and how anxious they tend to feel in general (Trait Anxiety, Y-2). Each response is recorded as selected on a scale from 1 to 4. Reverse-score the designated items by turning 1 into 4, 2 into 3, 3 into 2, and 4 into 1. For **State Anxiety** (Y-1, items 1–20), reverse items **1, 2, 5, 8, 10, 11, 15, 16, 19 and 20**. For **Trait Anxiety** (Y-2, items 21–40), reverse items **21, 23, 26, 27, 30, 33, 34, 36 and 39**. Add the 20 scored responses for each form separately. Each total ranges from **20 to 80**, with higher scores indicating greater anxiety. [Spielberger et al., 1983](https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/trait-state.html) · [Seok et al., 2018](https://www.mdpi.com/2071-1050/10/9/3311) · [Yang et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383064/)
 
 Adult screening studies commonly use cut-off scores of **40 for State Anxiety** and **44 for Trait Anxiety**. Scores at or above the relevant cut-off are flagged as elevated in those studies. These thresholds have limited specificity and should be interpreted with population-appropriate norms. They do not establish adolescent cut-offs. [Dümmler et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41416518/)
 
